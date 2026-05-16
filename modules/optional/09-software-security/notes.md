@@ -1,4 +1,4 @@
-# Module 3: Computer Security 💻
+# Optional Module 9: Software Security 🛡️
 
 > **Beginner note:** Computer security is about understanding how individual machines — operating systems, applications, and code — can be attacked and how to harden them. Think of it as the difference between network security (the roads and buildings) and computer security (locking the door and checking the plumbing inside).
 

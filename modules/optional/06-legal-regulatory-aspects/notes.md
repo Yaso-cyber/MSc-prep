@@ -1,4 +1,4 @@
-# Optional Module 7: Risk Management & GRC 📋
+# Optional Module 6: Legal and Regulatory Aspects of Information Security ⚖️
 
 > **Beginner note:** GRC stands for Governance, Risk, and Compliance. This is the management side of cybersecurity — the frameworks, processes, and regulations that organisations use to make sure their security decisions are strategic, defensible, and lawful. If you want to become a security consultant, auditor, CISO, or compliance manager, this is your core subject.
 

@@ -1,4 +1,4 @@
-# Module 4: Security Management 🏢
+# Core Module 1: Applied Security Management 🏢
 
 > **Beginner note:** Security management is about running a security programme for an organisation. It's less about hacking and more about strategy, policy, frameworks, and people. For a GRC career, this module is gold — it teaches you the language and structures that security professionals use to communicate with executives and regulators.
 

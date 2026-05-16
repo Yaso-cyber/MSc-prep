@@ -1,4 +1,4 @@
-# Optional Module 8: Digital Forensics 🔍
+# Optional Module 10: Digital Forensics 🔍
 
 > **Beginner note:** Digital forensics is about investigating cyber incidents and crimes using scientific methods. Think of it like detective work, but for computers. When something goes wrong — a breach, ransomware, insider theft — forensics investigators piece together what happened, how, and who was responsible.
 

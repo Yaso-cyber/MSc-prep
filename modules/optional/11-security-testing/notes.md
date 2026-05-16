@@ -1,4 +1,4 @@
-# Optional Module 9: Penetration Testing 🎯
+# Optional Module 11: Security Testing 🎯
 
 > **Beginner note:** Penetration testing (pen testing) is authorised, simulated hacking — you're paid to find security weaknesses before real attackers do. It's one of the most hands-on areas of cybersecurity. Even if you're headed for GRC, understanding how attacks work makes you a far better security professional.
 

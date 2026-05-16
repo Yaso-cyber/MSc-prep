@@ -1,4 +1,4 @@
-# Module 2: Cryptography 🔐
+# Core Module 2: Introduction to Cryptography and Security Mechanisms 🔐
 
 > **Beginner note:** Cryptography is the science of keeping secrets. It's the foundation of almost everything secure on the internet — from your banking app to WhatsApp messages. You don't need to be a mathematician, but you do need to understand *what* the maths achieves and *why* it matters.
 

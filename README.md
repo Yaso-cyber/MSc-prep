@@ -1,6 +1,6 @@
-# 🎓 MSc Information Security – Royal Holloway Study Plan
+# 🎓 MSc Information and Cyber Security – Royal Holloway Study Prep
 
-Welcome! This repository is your complete self-study companion for the **MSc in Information Security** at **Royal Holloway, University of London (RHUL)**.
+Welcome! This repository is your complete self-study companion for the **MSc in Information and Cyber Security** at **Royal Holloway, University of London (RHUL)**.
 
 It is designed to be **beginner-friendly** — no prior cybersecurity knowledge assumed. Every topic is explained clearly, with real-world examples, flashcards, and practice exams.
 
@@ -8,9 +8,13 @@ It is designed to be **beginner-friendly** — no prior cybersecurity knowledge 
 
 ## 🏫 About the Programme
 
-Royal Holloway's **Information Security Group (ISG)** is one of the world's leading academic centres for information security. The MSc covers both technical and management aspects of security, giving you a well-rounded qualification recognised globally.
+Royal Holloway's **Information Security Group (ISG)** is one of the world's leading academic centres for information security — the first programme of its kind in the world, **certified by GCHQ/NCSC**. The MSc covers cryptography, fraud detection, system security, network security, device security, and security management. You will complete a supervised dissertation on a topic of your choice.
 
-**Your focus areas:** GRC (Governance, Risk & Compliance) · Cloud Security · AI & Machine Learning for Security
+The programme is **180 credits** total: 120 credits of mandatory courses (core modules + dissertation) and 60 credits of optional modules (3 × 20 credits).
+
+- **Full-time:** 1 year
+- **Exams:** May/June (taught modules) + dissertation submitted in September
+- **NCSC certified** | **GCHQ certified** | UK Academic Centre of Excellence for cyber security research
 
 ---
 
@@ -18,22 +22,27 @@ Royal Holloway's **Information Security Group (ISG)** is one of the world's lead
 
 ### Core Modules (Everyone Takes These)
 
-| # | Module | What You'll Learn |
+| # | Module | What You'll Study |
 |---|--------|-------------------|
-| 1 | [Network Security](modules/core/01-network-security/notes.md) | How networks work and how to protect them |
-| 2 | [Cryptography](modules/core/02-cryptography/notes.md) | The maths behind keeping data secret |
-| 3 | [Computer Security](modules/core/03-computer-security/notes.md) | How computers are attacked and defended |
-| 4 | [Security Management](modules/core/04-security-management/notes.md) | Policies, standards, and running a security programme |
+| 1 | [Applied Security Management](modules/core/01-applied-security-management/notes.md) | Security strategies, risk management, policies, frameworks, and running a security programme |
+| 2 | [Introduction to Cryptography and Security Mechanisms](modules/core/02-cryptography-security-mechanisms/notes.md) | Cryptographic primitives, symmetric/asymmetric encryption, PKI, TLS, post-quantum |
+| 3 | [Cyber Entrepreneurship and Practice](modules/core/03-cyber-entrepreneurship-practice/notes.md) | Industry practice, business models, consultancy, start-up culture, career pathways |
+| 4 | [Research Methods in Cyber Security](modules/core/04-research-methods/notes.md) | Literature review, qualitative/quantitative methods, dissertation writing |
+| 5 | [Project (Dissertation)](modules/core/05-project/notes.md) | 10,000–20,000 word supervised research or applied project |
 
-### Optional Modules (Your Chosen Focus)
+### Optional Modules (Choose 3 × 20 Credits)
 
-| # | Module | Why It Matters for Your Career |
-|---|--------|-------------------------------|
-| 5 | [Cloud Security](modules/optional/05-cloud-security/notes.md) | Securing AWS, Azure, GCP environments |
-| 6 | [AI & ML for Security](modules/optional/06-ai-ml-security/notes.md) | Using AI to detect threats; understanding AI attacks |
-| 7 | [Risk Management & GRC](modules/optional/07-risk-management-grc/notes.md) | Frameworks, compliance, auditing, GDPR |
-| 8 | [Digital Forensics](modules/optional/08-digital-forensics/notes.md) | Investigating cyber incidents |
-| 9 | [Penetration Testing](modules/optional/09-penetration-testing/notes.md) | Ethical hacking fundamentals |
+| # | Module | What You'll Study |
+|---|--------|-------------------|
+| 6 | [Legal and Regulatory Aspects of Information Security](modules/optional/06-legal-regulatory-aspects/notes.md) | Legal obligations, GDPR, multi-jurisdiction risk, data protection, e-signatures |
+| 7 | [Cyber Crime](modules/optional/07-cyber-crime/notes.md) | CMA 1990, hacking case studies, malware, DDoS, forensics investigations |
+| 8 | [Smart Cards, RFIDs and Embedded Systems Security](modules/optional/08-smart-cards-rfid-embedded/notes.md) | EMV banking, SIM cards, RFID passports, satellite TV CAS, side-channel attacks |
+| 9 | [Software Security](modules/optional/09-software-security/notes.md) | Secure coding, exploitation, vulnerability classes, OWASP, malware |
+| 10 | [Digital Forensics](modules/optional/10-digital-forensics/notes.md) | Evidence collection, disk/memory forensics, chain of custody, legal requirements |
+| 11 | [Security Testing](modules/optional/11-security-testing/notes.md) | Penetration testing methodology, network/web vulnerabilities, exploitation, reporting |
+| 12 | [Cybersecurity to Critical Infrastructure Security](modules/optional/12-critical-infrastructure-security/notes.md) | CNI sectors, attack trees, ICS/SCADA, state actor case studies, network robustness |
+| 13 | [Human Aspects of Information Security and Privacy](modules/optional/13-human-aspects-security-privacy/notes.md) | Psychology of security, usable security, social engineering, privacy, surveillance |
+| 14 | [AI Security](modules/optional/14-ai-security/notes.md) | AI-enhanced defences, adversarial ML, securing AI systems, LLM security |
 
 ---
 
@@ -47,13 +56,13 @@ Royal Holloway's **Information Security Group (ISG)** is one of the world's lead
 
 ## 📅 Study Schedule
 
-👉 [16-Week Study Plan](study-schedule/study-plan.md) — A week-by-week guide to cover everything before September
+👉 [Study Plan](study-schedule/study-plan.md) — A week-by-week guide to cover all modules before September
 
 ---
 
 ## 📖 Resources
 
-👉 [Recommended Reading & Free Resources](resources/recommended-resources.md) — Websites, videos, tools, platforms, and certifications (all free or low-cost)
+👉 [Recommended Reading & Free Resources](resources/recommended-resources.md) — Websites, videos, tools, platforms, and certifications
 
 ---
 
@@ -64,6 +73,7 @@ Royal Holloway's **Information Security Group (ISG)** is one of the world's lead
 3. **Do the flashcards** after each section to test yourself
 4. **Take the practice exams** at the end of each module
 5. **Revisit weak areas** using the flashcards until you're confident
+6. **Choose your 3 optional modules** and focus extra time on those
 
 ---
 
@@ -74,6 +84,7 @@ Royal Holloway's **Information Security Group (ISG)** is one of the world's lead
 - ❓ **Ask "why"** — always ask why something is done, not just how
 - 🔄 **Repeat** — revisit flashcards weekly; spaced repetition works
 - 🛠️ **Hands-on** — try free labs on [TryHackMe](https://tryhackme.com) and [Hack The Box Academy](https://academy.hackthebox.com)
+- 📚 **Key text:** Anderson, R. *Security Engineering* (3rd ed., 2020) — free online; essential reading
 
 ---
 

@@ -1,4 +1,4 @@
-# Optional Module 6: AI & Machine Learning for Security 🤖
+# Optional Module 14: AI Security 🤖
 
 > **Beginner note:** AI and machine learning are transforming cybersecurity — both as defensive tools and as weapons. This module covers how these technologies work at a conceptual level, how they're used to detect threats, and crucially, how attackers are learning to exploit and abuse them.
 
